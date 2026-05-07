@@ -1,0 +1,67 @@
+# MCUXpresso IDE files
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Project specific build files
+Debug/
+Release/
+**/Debug/
+**/Release/
+
+# Build output
+*.axf
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.su
+
+# MCUXpresso project files (keep these commented if you want to share projects)
+# .cproject
+# .project
+# .settings/
+
+# Language server and indexer
+.cache/
+.indexer/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE workspace files
+*.launch
+*.workspace
+
+# Build system
+*.mk
+*.ld.orig
+
+# SDK and middleware (if you don't want to commit large libraries)
+# SDK/
+# middleware/
+
+# Documentation
+html/
+latex/
+
+# Log files
+*.log
+
+# JLink files
+JLink*.log
+.JLink/
