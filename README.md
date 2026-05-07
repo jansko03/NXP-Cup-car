@@ -144,8 +144,8 @@ Doska používa Arduino-kompatibilné konektory J1–J4. Nižšie sú uvedené o
 ### Cez MCUXpresso IDE (J-Link / CMSIS-DAP)
 
 1. Pripojte FRDM-KL27Z k počítaču cez USB (OpenSDA port)
-2. Kliknite na `Debug` (zelené ladenie) alebo `Run → Debug`
-3. MCUXpresso automaticky nahrá `.axf` do Flash a spustí program
+2. Kliknite na `Debug` (zelené ladenie) alebo `Run → Debug As → PEMicro probes`
+3. MCUXpresso automaticky nahrá a spustí program
 
 ---
 
